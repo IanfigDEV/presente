@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário!</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-title" class="visible">Clique nas estrelas para uma surpresa...</div>
+    <div id="sky" class="visible"></div>
+    <div id="final-message" class="phase-screen">
+        <h1>Para a Minha Princesa!</h1>
+        <p>Eu ainda estou descobrindo o seu universo,<br>mas as estrelas que já encontrei são incríveis!<br><br><strong>Feliz Aniversário!</strong></p>
+    </div>
+    <div id="transition-screen" class="phase-screen">
+        <h2 id="transition-line1">Pronto. Agora oficialmente te causei um 'Abalo Emocional'. 😄</h2>
+        <h3 id="transition-line2">Mas a surpresa não para por aqui...</h3>
+        <button id="start-phase2-btn">Clique para descobrir a Fase 2</button>
+    </div>
+    <div id="phase-2" class="phase-screen">
+
+        <svg id="constellation-isa" viewBox="0 0 160 110" width="160" height="110">
+            <line x1="30" y1="10" x2="30" y2="90" class="const-line"/>
+            <line x1="90" y1="10" x2="70" y2="30" class="const-line"/>
+            <line x1="70" y1="30" x2="80" y2="50" class="const-line"/>
+            <line x1="80" y1="50" x2="90" y2="70" class="const-line"/>
+            <line x1="90" y1="70" x2="70" y2="90" class="const-line"/>
+            <line x1="130" y1="10" x2="110" y2="90" class="const-line"/>
+            <line x1="130" y1="10" x2="150" y2="90" class="const-line"/>
+            <line x1="120" y1="60" x2="140" y2="60" class="const-line"/>
+            
+            <circle cx="30" cy="10" r="5" class="const-star"/>
+            <circle cx="30" cy="90" r="5" class="const-star"/>
+            <circle cx="90" cy="10" r="5" class="const-star"/>
+            <circle cx="70" cy="30" r="5" class="const-star"/>
+            <circle cx="80" cy="50" r="5" class="const-star"/>
+            <circle cx="90" cy="70" r="5" class="const-star"/>
+            <circle cx="70" cy="90" r="5" class="const-star"/>
+            <circle cx="130" cy="10" r="5" class="const-star"/>
+            <circle cx="110" cy="90" r="5" class="const-star"/>
+            <circle cx="150" cy="90" r="5" class="const-star"/>
+            <circle cx="120" cy="60" r="5" class="const-star"/>
+            <circle cx="140" cy="60" r="5" class="const-star"/>
+        </svg>
+
+        <h2 id="phase2-title">No meio de tantas estrelas,<br>a que mais brilhou para mim foi esta.</h2>
+        <h3 id="phase2-subtitle">E por isso, eu quis te dar isso:</h3>
+
+        <div id="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-box-body"></div>
+            <div class="gift-bow"></div>
+        </div>
+
+        <div id="promise-container">
+            <div class="promise-item">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <h3>A Carta (Versão Real)</h3>
+                <p>Se você está lendo isso, é porque já encontrou a carta de verdade que te trouxe até aqui.</p>
+            </div>
+            <div class="promise-item">
+                <i class="fa-solid fa-ticket-simple"></i>
+                <h3>O Vale-Primeiro-Rolê</h3>
+                <p>O convite oficial para o nosso primeiro capítulo. (Destino: um açaí no Lago?)</p>
+            </div>
+            <div class="promise-item">
+                <i class="fa-solid fa-headphones"></i>
+                <h3>Nossa Trilha Sonora</h3>
+                <p>Começa hoje com "Água com Açúcar". A próxima faixa é você quem escolhe.</p>
+            </div>
+        </div>
+    </div>
+    <div id="epilogue-screen" class="phase-screen">
+        <p id="epilogue-line1">Fim do show por hoje…</p>
+        <p id="epilogue-line2">Mas se depender de mim, é só o começo. 💫</p>
+    </div>
+    <audio id="background-music" loop>
+        <source src="aguacomaçucar.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
